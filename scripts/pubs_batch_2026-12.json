@@ -1,0 +1,192 @@
+[
+ {
+  "title": "Cortex-wide imaging in naturally behaving mice with 1-gram wireless mesoscopes",
+  "date": "2026-10-19",
+  "venue": "Nature",
+  "pub_type": "journal",
+  "authors": ["Yuanlong Zhang", "Angran Li", "Lekang Yuan", "Mingrui Wang", "Weihao Zhao", "Zhenbo Wang", "Boyang Zang", "Yangxuan Zhou", "Tao Yu", "Lin Gao", "Yu Wu", "Rongkang Zhu", "Mengyi Tian", "Kun Li", "Jiamin Wu", "Pu Dai", "Qionghai Dai"],
+  "paperurl": "https://www.nature.com/articles/s41586-026-11293-x",
+  "doi": "10.1038/s41586-026-11293-x",
+  "code_url": "https://doi.org/10.6084/m9.figshare.33942148",
+  "dataset_url": "https://doi.org/10.6084/m9.figshare.33942097",
+  "links": [
+   ["Dataset (Figshare)", "https://doi.org/10.6084/m9.figshare.33942097"],
+   ["Airscope Toolbox (Figshare)", "https://doi.org/10.6084/m9.figshare.33942148"],
+   ["Nature News & Views", "https://doi.org/10.1038/d41586-026-03380-w"]
+  ],
+  "icon": "2026/2026_nature_airscope/icon.png",
+  "abstract": "Revealing how distributed cortical circuits coordinate behaviour in freely moving animals remains a central challenge in systems neuroscience, constrained by limited fields of view, low throughput and the tethering required by current miniaturized microscopes. Here we present Airscope, a wireless mesoscope delivering 4-μm lateral resolution across a 6-mm field of view at 12.5 Hz, weighing 1.0 g. An aspheric-lens design achieves a 2.84-times-shorter total track length than previous miniaturized microscopes while matching the neuron yield of benchtop one-photon mesoscopes; a tailored wireless link supports cable-free calcium imaging from more than 8,500 neurons per animal (25-fold increase). Paired with a zero-shot behaviour analyser, Airscope enables cortical imaging across rich behavioural conditions, including room-scale enriched arenas, swimming assays and multi-organ implantation, with concurrent recording from multiple animals. Using Airscope, we demonstrate versatile applications of untethered cortical imaging across diverse behavioural paradigms. We identify cortical activity patterns across multiple dorsal regions that correlate with behavioural signatures of social dominance and show that dorsal-cortical population activity prospectively decodes competition outcomes across paired animals. We observe reward-location-associated cortical activity patterns during maze exploration, and characterize Granger causal influence from spinal cord to cortex during fear conditioning, enabled by simultaneous brain–spinal-cord recordings. By uniting large-scale, cellular-resolution recording with unconstrained behaviour, Airscope makes naturalistic, multi-animal cortical recording experimentally practical, and provides a broadly accessible technology for systems neuroscience."
+ },
+ {
+  "title": "CalM: A Self-Supervised Foundation Model for Population Dynamics in Calcium Imaging Data",
+  "date": "2026-09-29",
+  "venue": "Proceedings of the 43rd International Conference on Machine Learning",
+  "pub_type": "conference",
+  "authors": ["Xinhong Xu", "Yimeng Zhang", "Qichen Qian", "Yuanlong Zhang"],
+  "paperurl": "https://proceedings.mlr.press/v306/xu26ci.html",
+  "code_url": "https://github.com/TSuXinH/CalM",
+  "links": [
+   ["arXiv", "https://arxiv.org/abs/2604.04958"],
+   ["Code", "https://github.com/TSuXinH/CalM"],
+   ["ICML 2026 poster", "https://icml.cc/virtual/2026/poster/63975"]
+  ],
+  "icon": "2026/2026_icml_calm/icon.png",
+  "abstract": "Recent work suggests that large-scale, multi-animal modeling can significantly improve neural recording analysis. However, for functional calcium traces, existing approaches remain task-specific, limiting transfer across common neuroscience objectives. To address this challenge, we propose CalM, a self-supervised neural foundation model trained solely on neuronal calcium traces and adaptable to multiple downstream tasks, including forecasting and decoding. Our key contribution is a pretraining framework, composed of a high-performance tokenizer mapping single-neuron traces into a shared discrete vocabulary, and a dual-axis autoregressive transformer modeling dependencies along both the neural and the temporal axis. We evaluate CalM on a large-scale, multi-animal, multi-session dataset. On the neural population dynamics forecasting task, CalM achieves competitive performance against strong specialized baselines after pretraining. With a task-specific head, CalM further adapts to the behavior decoding task and achieves superior results compared with supervised decoding models. Moreover, linear analyses of CalM representations reveal interpretable functional structures beyond predictive accuracy. Taken together, we propose a novel and effective self-supervised pretraining paradigm for foundation models based on calcium traces, paving the way for scalable pretraining and broad applications in functional neural analysis. Code is released at https://github.com/TSuXinH/CalM."
+ },
+ {
+  "title": "SpikeSSL: A Universal Spike Inference Framework with Dynamics-Informed State-Space Layers",
+  "date": "2026-12-08",
+  "venue": "Conference on Neural Information Processing Systems (NeurIPS 2026)",
+  "pub_type": "conference",
+  "authors": ["Chenghao Yue", "Siming Xing", "Shuran Liu", "Angran Li", "Yuanlong Zhang"],
+  "paperurl": "https://arxiv.org/abs/2610.11456",
+  "doi": "10.48550/arXiv.2610.11456",
+  "code_url": "https://github.com/detimage123/SpikeSSL",
+  "links": [
+   ["Code", "https://github.com/detimage123/SpikeSSL"],
+   ["NeurIPS 2026 poster", "https://neurips.cc/virtual/2026/poster/153966"]
+  ],
+  "icon": "2026/2026_neurips_spikessl/icon.png",
+  "abstract": "Two-photon calcium imaging is a standard tool for recording large neural populations in vivo, yet inferring spikes accurately across the growing diversity of calcium indicators remains an open problem. Existing supervised methods achieve reasonable in-domain accuracy but generalize poorly to unseen indicators, because different indicators induce distinct fluorescence kinetics and signal statistics while existing architectures remain relatively simple generic temporal regressors without dynamics-matched inductive bias. We propose SpikeSSL, a universal spike inference framework whose temporal backbone is a bank of bidirectional IIR state-space layers broadly motivated by calcium dynamics. A multi-modal conditioning encoder maps indicator identity, sampling rate, and trace-level signal statistics into a global conditioning vector that modulates the backbone via Adaptive Layer Normalization, while a heteroscedastic variance head provides calibrated per-frame uncertainty. On a benchmark with five fixed evaluation splits built from 33 public ground-truth datasets, SpikeSSL achieves state-of-the-art performance in both in-domain and zero-shot leave-one-indicator-out settings. We also develop a biophysical simulation pipeline capable of generating paired fluorescence-spike traces with systematically varied kinetic parameters, spike statistics, response nonlinearities, baseline drift, and noise. Using this pipeline, we synthesize approximately 11,000 simulated traces. Augmenting training with these data effectively closes the cross-indicator domain gap and improves zero-shot generalization. Code is publicly available at https://github.com/detimage123/SpikeSSL."
+ },
+ {
+  "title": "Controlled Attribution for Selective Visual Reinspection in Multimodal LLMs",
+  "date": "2026-12-01",
+  "venue": "AAAI Conference on Artificial Intelligence (AAAI 2027), accepted",
+  "pub_type": "conference",
+  "authors": ["Chenghao Yue", "Yu Luo", "Yuanlong Zhang"],
+  "paperurl": "https://arxiv.org/abs/2612.02370",
+  "doi": "10.48550/arXiv.2612.02370",
+  "code_url": "https://github.com/detimage123/SVR",
+  "links": [
+   ["Code", "https://github.com/detimage123/SVR"]
+  ],
+  "icon": "2026/2026_aaai_svr/icon.png",
+  "abstract": "Multimodal large language models typically apply one visual processing path to questions with sharply different evidence requirements. A localized second view can reveal small objects or text, but it can also add cost, remove global context, or induce a generic second-pass effect. Accuracy gains alone therefore leave the source of improvement ambiguous. We present a controlled study of selective visual reinspection for frozen multimodal models. Active utility records repairs of incorrect direct answers and harms to correct ones, while matched controls replace the question-conditioned crop with a repeated original image, center crop, or random crop. On the pooled detail-centric family, localized reinspection outperforms all three controls under cluster-aware tests, while confidence routing concentrates positive utility on selected examples. A fixed-answerer intervention raises InternVL3 accuracy when its self-predicted crop is replaced by a Qwen-predicted crop, indicating that localization quality is a major bottleneck on V*. MMVP and Diagram+Table reveal generic reconsideration and lost-context failure modes. Reinspection helps when the acquired view supplies relevant evidence without removing necessary context. The code is publicly available at https://github.com/detimage123/SVR."
+ },
+ {
+  "title": "Rapid robust high-fidelity 3D neuronal extraction from multiview calcium imaging datasets",
+  "date": "2026-09-07",
+  "venue": "Nature Methods",
+  "pub_type": "journal",
+  "authors": ["Yujia Chen", "Guoxun Zhang", "Mingrui Wang", "Yuanlong Zhang", "Jingyu Xie", "Zhifeng Zhao", "Ruqi Huang", "Jiamin Wu", "Qionghai Dai"],
+  "paperurl": "https://www.nature.com/articles/s41592-026-03215-6",
+  "doi": "10.1038/s41592-026-03215-6",
+  "icon": "2026/2026_nm_dw3d/icon.png",
+  "abstract": "Recent developments in imaging facilitate large-scale three-dimensional (3D) neuronal recording. While the resulting large datasets shed light on population-level neural coding, extracting neuronal calcium dynamics from 3D volumes remains more challenging than from two-dimensional images due to noise and scattering. Here we present DeepWonder3D, a general end-to-end pipeline for rapid and robust 3D neuronal extraction with high fidelity. Instead of processing voxel by voxel, DeepWonder3D works on the multiview projections of 3D imaging data obtained either digitally or optically through specific point spread functions and is therefore applicable to diverse techniques, including point-scanning microscopy, light-field microscopy and two-photon synthetic aperture microscopy. Integrating denoising, resolution registration, background removal, neuronal extraction and multiview fusion into a unified pipeline tailored for large-scale high-resolution datasets contaminated by noise and scattering, DeepWonder3D outperforms state-of-the-art methods in 3D localization accuracy with a tenfold reduction in computational costs, validated by numerical simulations and a hybrid two-photon/light-field imaging system. With the RUSH3D mesoscope, DeepWonder3D achieves high-fidelity 3D calcium extraction of tens of thousands of neurons across the mouse cortex within hours."
+ },
+ {
+  "title": "Self-supervised denoising strategies for multimodality light-field microscopy",
+  "date": "2026-07-07",
+  "venue": "Advanced Photonics Nexus",
+  "pub_type": "journal",
+  "authors": ["Xuyu Zeng", "Xingye Chen", "Zhifeng Zhao", "Yuanlong Zhang", "Fei Dai"],
+  "paperurl": "https://doi.org/10.1117/1.APN.5.5.056009",
+  "doi": "10.1117/1.APN.5.5.056009",
+  "icon": "2026/2026_apn_lfdenoise/icon.png",
+  "abstract": "Light-field fluorescence microscopy (LFM) enables high-speed volumetric imaging by capturing 3D information in a single snapshot. However, its reconstruction quality is severely degraded by detection noise. We propose SSD-LFM, a self-supervised denoising framework that incorporates physical models, to substantially remove noise-induced artifacts in multimodality LFM. The SSD-LFM model is trained exclusively on low-signal-to-noise ratio (SNR) data, bypassing the need for paired noisy-clean datasets for network training. The denoising performance of SSD-LFM is validated on conventional LFM, scanning LFM (sLFM), and two-photon excitation LFM (TP-LFM). Comprehensive evaluations on both simulated and experimental data demonstrate that SSD-LFM achieves artifact-free 3D reconstruction with over 5-fold fewer photons. For time-lapse imaging, the self-supervised architecture further enables SSD-LFM to operate only on the collected noisy raw data, overcoming generalization constraints inherent in supervised methods. Due to the significantly improved quality under low-SNR excitation, SSD-LFM enables long-term volumetric observation of phototoxicity-vulnerable bioprocesses."
+ },
+ {
+  "title": "Unsupervised transfer learning enables multi-animal tracking without training annotation",
+  "date": "2026-05-04",
+  "venue": "Nature Methods",
+  "pub_type": "journal",
+  "authors": ["Yixin Li", "Qi Zhang", "Yuanlong Zhang", "Jiaqi Fan", "Zhi Lu", "Xinhong Xu", "Xinyang Li", "Ziwei Li", "Jiamin Wu", "Qionghai Dai"],
+  "paperurl": "https://www.nature.com/articles/s41592-026-03051-8",
+  "doi": "10.1038/s41592-026-03051-8",
+  "icon": "2026/2026_nm_udmt/icon.png",
+  "abstract": "Quantitative ethology necessitates accurate tracking of animal locomotion, especially for population-level analyses involving multiple individuals. However, current methods mostly rely on laborious annotations for supervised training and have restricted performance under challenging conditions. Here we present an unsupervised deep transfer learning method for multi-animal tracking (UDMT) that achieves state-of-the-art performance without requiring training annotations. By synergizing a bidirectional closed-loop tracking strategy, a spatiotemporal transformer network and three dedicated modules for localization refining, bidirectional identity correction and automatic parameter tuning, UDMT can track multiple animals accurately under various challenging conditions, such as crowding, occlusion, rapid motion, low image contrast and cross-species experiments. We demonstrate the versatility of UDMT on five different kinds of model animals, including mice, rats, Drosophila, Caenorhabditis elegans and Betta splendens. Combined with a head-mounted miniaturized microscope, we illustrate the power of UDMT for neuroethological interrogations to decipher the correlations between animal locomotion and neural activity."
+ },
+ {
+  "title": "High-fidelity intravital imaging of biological dynamics with latent-space-enhanced digital adaptive optics",
+  "date": "2026-04-23",
+  "venue": "Nature Biotechnology",
+  "pub_type": "journal",
+  "authors": ["Yunmin Zeng", "Qi Zhang", "Yihong Xiao", "Shidong Wu", "Seonghoon Kim", "Yunhao Zhang", "Mingrui Wang", "Yuanlong Zhang", "Xinyang Li", "Zhi Lu", "Jiamin Wu", "Qionghai Dai"],
+  "paperurl": "https://www.nature.com/articles/s41587-026-03107-2",
+  "doi": "10.1038/s41587-026-03107-2",
+  "icon": "2026/2026_nbt_leao/icon.png",
+  "abstract": "Intravital fluorescence microscopy is hampered by optical aberrations arising from heterogeneous distributions of the refractive index. Adaptive optics (AO) methods are either costly and slow, requiring additional hardware, or inaccurate due to lack of wavefront information in multiple angular directions. Here we present a latent-space-enhanced digital AO (LEAO) method that uses wave-optics priors embedded in high-dimensional spatial–angular data and semantically disentangles their representations in the latent space. LEAO achieves more than sixfold higher aberration estimation accuracy than the existing approach (coordinate-based neural representations for computational AO). It also exhibits strong robustness across different system configurations and imaging conditions, achieving almost an order of magnitude higher accuracy than iterative digital AO under extreme conditions such as a low signal-to-noise ratio of 3.4 dB. We experimentally demonstrate that LEAO improves diverse biological observations in vivo, such as large-scale tracking of T cells across an entire lymph node, multiregional neural recording in mouse cortex and long-term monitoring of neutrophil activation, extravasation and clearing through mouse intact skull after traumatic brain injury."
+ },
+ {
+  "title": "Multifocal fluorescence video-rate imaging of centimetre-wide arbitrarily shaped brain surfaces at micrometric resolution",
+  "date": "2023-12-06",
+  "venue": "Nature Biomedical Engineering",
+  "pub_type": "journal",
+  "authors": ["Hao Xie", "Xiaofei Han", "Guihua Xiao", "Hanyun Xu", "Yuanlong Zhang", "Guoxun Zhang", "Qingwei Li", "Jing He", "Dan Zhu", "Xinguang Yu", "Qionghai Dai"],
+  "paperurl": "https://www.nature.com/articles/s41551-023-01155-6",
+  "doi": "10.1038/s41551-023-01155-6",
+  "links": [
+   ["Preprint (bioRxiv)", "https://doi.org/10.1101/2022.02.22.481397"]
+  ],
+  "image": "/images/pubs/2022/spinning_disk.jpg",
+  "replaces": "2022-03-01-spinning-disk-multifocal-microscopy-for-dynamic-arbitrarily-shaped-surface-imaging-at-centimetre-scale-and-micrometre-resolution.md",
+  "redirect_from": ["/publication/spinning-disk-multifocal-microscopy-for-dynamic-arbitrarily-shaped-surface-imaging-at-centimetre-scale-and-micrometre-resolution"],
+  "abstract": "Fluorescence microscopy allows for the high-throughput imaging of cellular activity across brain areas in mammals. However, capturing rapid cellular dynamics across the curved cortical surface is challenging, owing to trade-offs in image resolution, speed, field of view and depth of field. Here we report a technique for wide-field fluorescence imaging that leverages selective illumination and the integration of focal areas at different depths via a spinning disc with varying thickness to enable video-rate imaging of previously reconstructed centimetre-scale arbitrarily shaped surfaces at micrometre-scale resolution and at a depth of field of millimetres. By implementing the technique in a microscope capable of acquiring images at 1.68 billion pixels per second and resolving 16.8 billion voxels per second, we recorded neural activities and the trajectories of neutrophils in real time on curved cortical surfaces in live mice. The technique can be integrated into many microscopes and macroscopes, in both reflective and fluorescence modes, for the study of multiscale cellular interactions on arbitrarily shaped surfaces."
+ },
+ {
+  "title": "HiLo Based Line Scanning Temporal Focusing Microscopy for High-Speed, Deep Tissue Imaging",
+  "date": "2021-08-17",
+  "venue": "Membranes",
+  "pub_type": "journal",
+  "authors": ["Ruheng Shi", "Yuanlong Zhang", "Tiankuang Zhou", "Lingjie Kong"],
+  "paperurl": "https://www.mdpi.com/2077-0375/11/8/634",
+  "doi": "10.3390/membranes11080634",
+  "icon": "2021/2021_membranes_hilo/icon.png",
+  "abstract": "High-speed, optical-sectioning imaging is highly desired in biomedical studies, as most bio-structures and bio-dynamics are in three-dimensions. Compared to point-scanning techniques, line scanning temporal focusing microscopy (LSTFM) is a promising method that can achieve high temporal resolution while maintaining a deep penetration depth. However, the contrast and axial confinement would still be deteriorated in scattering tissue imaging. Here, we propose a HiLo-based LSTFM, utilizing structured illumination to inhibit the fluorescence background and, thus, enhance the image contrast and axial confinement in deep imaging. We demonstrate the superiority of our method by performing volumetric imaging of neurons and dynamical imaging of microglia in mouse brains in vivo."
+ },
+ {
+  "title": "Contrast and axial confinement enhancement in deep imaging via HiLo-based line-scanning temporal focusing microscopy",
+  "date": "2021-12-07",
+  "venue": "Proc. SPIE 11922, Advances in Microscopic Imaging III",
+  "pub_type": "conference",
+  "authors": ["Ruheng Shi", "Yuanlong Zhang", "Tiankuang Zhou", "Lingjie Kong"],
+  "paperurl": "https://doi.org/10.1117/12.2615807",
+  "doi": "10.1117/12.2615807",
+  "slug": "contrast-and-axial-confinement-enhancement-in-deep-imaging-via-hilo-based-line-scanning-temporal-focusing-microscopy-spie",
+  "image": "/images/pubs/2021/hilo-based-line-scanning-temporal-focusing-microscopy-for-high-speed-deep-tissue-imaging.jpg",
+  "abstract": "We propose HiLo based line-scanning temporal focusing microscopy to enhance contrast and axial confinement in deep imaging, and demonstrate its superiority by volumetric imaging of microglia and neurons in mouse brains in vivo."
+ },
+ {
+  "title": "Contrast and axial confinement enhancement in deep imaging via HiLo based line-scanning temporal focusing microscopy",
+  "date": "2021-06-20",
+  "venue": "European Conferences on Biomedical Optics 2021 (ECBO)",
+  "pub_type": "conference",
+  "authors": ["Ruheng Shi", "Yuanlong Zhang", "Tiankuang Zhou", "Lingjie Kong"],
+  "paperurl": "https://doi.org/10.1364/ECBO.2021.EM1A.42",
+  "doi": "10.1364/ECBO.2021.EM1A.42",
+  "slug": "contrast-and-axial-confinement-enhancement-in-deep-imaging-via-hilo-based-line-scanning-temporal-focusing-microscopy-ecbo",
+  "image": "/images/pubs/2021/hilo-based-line-scanning-temporal-focusing-microscopy-for-high-speed-deep-tissue-imaging.jpg",
+  "abstract": "We propose HiLo based line-scanning temporal focusing microscopy to enhance contrast and axial confinement in deep imaging, and demonstrate its superiority by volumetric imaging of microglia and neurons in mouse brains in vivo."
+ },
+ {
+  "title": "Video rate spectroscopy via Fourier-spectral-multiplexing",
+  "date": "2019-03-04",
+  "venue": "Proc. SPIE, High-Speed Biomedical Imaging and Spectroscopy IV",
+  "pub_type": "conference",
+  "authors": ["Chao Deng", "Xuemei Hu", "Jinli Suo", "Yuanlong Zhang", "Zhili Zhang", "Qionghai Dai"],
+  "paperurl": "https://doi.org/10.1117/12.2506153",
+  "doi": "10.1117/12.2506153",
+  "abstract": "Spectroscopy is an important tool having already been applied in various research fields, but still limited in observation of dynamic scenes. In this paper, we propose a video rate spectroscopy via Fourier-spectral-multiplexing (FSM-VRS) which exploits both spectral and spatial sparsity. Under the computational imaging scheme, the hyperspectral datacube is first modulated by several broadband bases, and then mapped into different regions in the Fourier domain. The encoded image compressed both in spectral and spatial are finally collected by a monochrome detector. Correspondingly, the reconstruction is essentially a Fourier domain extraction and spectral dimensional back projection with low computational load. The encoding and decoding process of the FSM-VRS is simple thus can be implemented in a low cost manner. The temporary resolution of the FSM-VRS is only limited by the camera frame rate. We demonstrate the high performance of our method by quantitative evaluation on simulation data and build a prototype system experimentally for further validation."
+ },
+ {
+  "title": "Snapshot hyperspectral imaging via spectral basis multiplexing in Fourier domain",
+  "date": "2018-11-28",
+  "venue": "Optics Express",
+  "pub_type": "journal",
+  "authors": ["Chao Deng", "Xuemei Hu", "Jinli Suo", "Yuanlong Zhang", "Zhili Zhang", "Qionghai Dai"],
+  "paperurl": "https://doi.org/10.1364/OE.26.032509",
+  "doi": "10.1364/OE.26.032509",
+  "abstract": "Hyperspectral imaging is an important tool having been applied in various fields, but still limited in observation of dynamic scenes. In this paper, we propose a snapshot hyperspectral imaging technique which exploits both spectral and spatial sparsity of natural scenes. Under the computational imaging scheme, we conduct spectral dimension reduction and spatial frequency truncation to the hyperspectral data cube and snapshot it in a low cost manner. Specifically, we modulate the spectral variations by several broadband spectral filters, and then map these modulated images into different regions in the Fourier domain. The encoded image compressed in both spectral and spatial are finally collected by a monochrome detector. Correspondingly, the reconstruction is essentially a Fourier domain extraction and spectral dimensional back projection with low computational load. This Fourier-spectral multiplexing in a 2D sensor simplifies both the encoding and decoding process, and makes hyperspectral data captured in a low cost manner. We demonstrate the high performance of our method by quantitative evaluation on simulation data and build a prototype system experimentally for further validation."
+ },
+ {
+  "title": "Single-pixel phase and fluorescence microscope",
+  "date": "2018-11-27",
+  "venue": "Optics Express",
+  "pub_type": "journal",
+  "authors": ["Yang Liu", "Jinli Suo", "Yuanlong Zhang", "Qionghai Dai"],
+  "paperurl": "https://doi.org/10.1364/OE.26.032451",
+  "doi": "10.1364/OE.26.032451",
+  "abstract": "Multimodal microscopes either use multiple cameras or a single camera to multiplex different modes spatially. The former needs expertise demanding alignment and the latter suffers from limited spatial resolution. Here, we report an alignment-free full-resolution simultaneous fluorescence and phase imaging approach using single-pixel detectors. By combining reference-free interferometry with single-pixel imaging scheme, we employ structured illumination to encode the phase and fluorescence of the sample into two single-pixel detection arms, and then conduct reconstruction computationally from the illumination patterns and recorded correlated measurements. The recovered fluorescence and phase images are inherently aligned thanks to single-pixel imaging scheme. To validate the proposed method, we built a proof-of-concept setup for first imaging the phase of an etched glass with given etching depth and then imaging the phase and fluorescence of the quantum dot sample. This method holds great potential for multispectral fluorescence microscopy with additional single-pixel detectors or a spectrometer. Besides, this cost-efficient multimodal system might find broad applications in biomedical science and material science."
+ }
+]

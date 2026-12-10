@@ -23,6 +23,7 @@ Academic Appointments
 
 Selected Publications
 ======
+* Yuanlong Zhang*, Angran Li*, Lekang Yuan*, Mingrui Wang*, Weihao Zhao*, Zhenbo Wang, Boyang Zang, Yangxuan Zhou, Tao Yu, Lin Gao, Yu Wu, Rongkang Zhu, Mengyi Tian, Kun Li, Jiamin Wu‡, Pu Dai‡, and Qionghai Dai‡. “Cortex-wide imaging in naturally behaving mice with 1-gram wireless mesoscopes”, <em>Nature</em> (2026).
 * Yuanlong Zhang*, Mingrui Wang*, Qiyu Zhu*, Yuduo Guo, Bo Liu, Jiamin Li, Xiao Yao, Chui Kong, Yi Zhang, Yuchao Huang, Hai Qi, Jiamin Wu‡, Zengcai V. Guo‡, & Qionghai Dai‡. “Long-term mesoscale imaging of 3D intercellular dynamics across a mammalian organ”, <em>Cell</em> (2024).
 * Yuanlong Zhang*, Lekang Yuan*, Qiyu Zhu*, Jiamin Wu, Tobias Nöbauer, Rujin Zhang, Guihua Xiao, Mingrui Wang, Hao Xie, Zengcai Guo, Qionghai Dai‡, and Alipasha Vaziri‡. “A miniaturized mesoscope for the large-scale single-neuron-resolved imaging of neuronal activity in freely behaving mice”, <em>Nature Biomedical Engineering</em> (2024).
 * Guoxun Zhang*, Xiaopeng Li*, Yuanlong Zhang*, Xiaofei Han, Xinyang Li, Jinqiang Yu, Boqi Liu, Jiamin Wu‡, Li Yu‡, and Qionghai Dai‡. “Bio-friendly long-term subcellular dynamic recording by self-supervised image enhancement microscopy”, <em>Nature Methods</em> (2023).
@@ -42,4 +43,4 @@ Awards
 
 ---
 
-*Last updated: 2025-11-10*
+*Last updated: 2026-12-10*

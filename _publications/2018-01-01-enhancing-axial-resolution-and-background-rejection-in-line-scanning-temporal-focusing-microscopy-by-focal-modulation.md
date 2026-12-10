@@ -3,7 +3,7 @@ title: "Enhancing axial resolution and background rejection in line-scanning tem
 collection: publications
 category: manuscripts
 pub_type: conference
-permalink: /publication/enhancing-axial-resolution-and-background-rejection-in-line-scanning-temporal-focusing-microscopy-by-focal-modulation
+permalink: /publication/enhancing-axial-resolution-and-background-rejection-in-line-scanning-temporal-focusing-microscopy-by-focal-modulation-nonlinear-photonics-2018
 excerpt: ""
 date: 2018-01-01
 venue: "Nonlinear Photonics"
