@@ -1,0 +1,33 @@
+---
+layout: archive
+title: "In the Media"
+permalink: /media/
+author_profile: true
+---
+
+{% include base_path %}
+
+<p class="media-intro">Stories about our work written for a general audience, from news outlets, journal news sections and university press offices, newest first. Headlines are shown in their original language.</p>
+
+{% assign media_items = site.data.media.coverage | sort: "date" | reverse %}
+
+<div class="media-list">
+  {% for m in media_items %}
+  <article class="media-item">
+    <p class="media-item__meta">
+      <span class="media-item__outlet">{{ m.outlet }}</span>
+      <span class="media-item__date">{% if m.date_display %}{{ m.date_display }}{% else %}{{ m.date | date: "%B %-d, %Y" }}{% endif %}</span>
+      {% if m.label %}<span class="media-item__label">{{ m.label }}</span>{% endif %}
+    </p>
+    <h2 class="media-item__title"><a href="{{ m.url }}">{{ m.title }}</a></h2>
+    {% if m.title_en %}<p class="media-item__title-en">{{ m.title_en }}</p>{% endif %}
+    {% if m.byline %}<p class="media-item__byline">By {{ m.byline }}</p>{% endif %}
+    {% if m.summary %}<p class="media-item__summary">{{ m.summary }}</p>{% endif %}
+    {% if m.also %}<p class="media-item__also"><a href="{{ m.also.url }}">{{ m.also.label }}</a></p>{% endif %}
+    {% if m.paper %}
+      {% assign p = site.data.media.papers[m.paper] %}
+      {% if p %}<p class="media-item__paper">The paper: <a href="{{ p.url | relative_url }}">{{ p.title }}</a>, <em>{{ p.venue }}</em></p>{% endif %}
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>

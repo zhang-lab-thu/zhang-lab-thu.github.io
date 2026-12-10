@@ -1,0 +1,193 @@
+# Press coverage shown on /media/ (newest first; the page sorts by `date`).
+#
+# To add a story, append an entry under `coverage`:
+#   date:         YYYY-MM-DD (used for sorting; shown unless date_display is set)
+#   date_display: optional text shown instead of the date, e.g. "November 2024"
+#   outlet:       name of the outlet
+#   label:        optional tag, e.g. "Press release", "Interview", "News & Views"
+#   title:        headline in its original language
+#   title_en:     optional English translation of a non-English headline
+#   url:          link to the story
+#   byline:       optional author(s)
+#   summary:      one or two sentences, in our own words
+#   paper:        key from `papers` below (optional)
+#   also:         optional extra link, {label: ..., url: ...}
+
+papers:
+  airscope:
+    title: "Cortex-wide imaging in naturally behaving mice with 1-gram wireless mesoscopes"
+    venue: "Nature (2026)"
+    url: /publication/cortex-wide-imaging-in-naturally-behaving-mice-with-1-gram-wireless-mesoscopes
+  rush3d:
+    title: "Long-term mesoscale imaging of 3D intercellular dynamics across a mammalian organ"
+    venue: "Cell (2024)"
+    url: /publication/long-term-mesoscale-imaging-of-3d-intercellular-dynamics-across-a-mammalian-organ
+  mesolf:
+    title: "Mesoscale volumetric light-field (MesoLF) imaging of neuroactivity across cortical areas at 18 Hz"
+    venue: "Nature Methods (2023)"
+    url: /publication/mesoscale-volumetric-light-field-mesolf-imaging-of-neuroactivity-across-cortical-areas-at-18-hz
+
+coverage:
+  # ---------------------------------------------------------------- Airscope
+  - date: 2026-11-26
+    outlet: "Scientist Live"
+    title: "One-gram wireless microscope tracks brain activity in freely moving mice"
+    url: "https://www.scientistlive.com/one-gram-wireless-microscope-tracks-brain-activity-in-freely-moving-mice/"
+    byline: "Matt Poile"
+    summary: "A report on Airscope, our head-mounted wireless microscope that resolves individual cells across a field of view about 6 mm wide and recorded more than 8,500 neurons in a single mouse."
+    paper: airscope
+
+  - date: 2026-11-24
+    outlet: "Nature"
+    label: "News & Views"
+    title: "Mini microscope captures brain activity while mice are on the go"
+    url: "https://doi.org/10.1038/d41586-026-03380-w"
+    byline: "Weijian Yang and Marco Tripodi"
+    summary: "Two researchers discuss Airscope in Nature's News & Views forum: how it combines a lightweight design with fully untethered operation, and which trade-offs remain."
+    paper: airscope
+
+  - date: 2026-10-26
+    outlet: "澎湃新闻 (The Paper)"
+    label: "Interview"
+    title: "对话清华张元龙：世界上最轻的无线介观显微镜是如何造出来的"
+    title_en: "In conversation with Tsinghua's Yuanlong Zhang: how the world's lightest wireless mesoscope was built"
+    url: "https://www.tsinghua.edu.cn/info/1182/128951.htm"
+    byline: "宦艳红"
+    summary: "An interview with Yuanlong Zhang on the engineering behind Airscope, from removing the cable to fitting optics and electronics into one gram, and on the decision to open-source the hardware and algorithms."
+    paper: airscope
+
+  - date: 2026-10-24
+    outlet: "光明日报 (Guangming Daily)"
+    title: "世界最轻介观显微镜仅重1克"
+    title_en: "The world's lightest mesoscope weighs just 1 gram"
+    url: "https://www.tsinghua.edu.cn/info/1182/128943.htm"
+    byline: "邓晖"
+    summary: "Explains why imaging the brain of a freely moving animal is hard, and how the team co-designed optics, illumination, electronics and wireless transmission to reach a 6-mm field of view at single-cell resolution in a 1-gram device."
+    paper: airscope
+
+  - date: 2026-10-23
+    outlet: "Sixth Tone"
+    title: "China Develops 1-Gram, Wireless Microscope for Lab Animal Use"
+    url: "https://www.sixthtone.com/news/1019158"
+    byline: "Jiang Xinyi"
+    summary: "Covers Airscope's recordings of more than 8,500 neurons as a mouse explores, climbs and interacts with others, with comments from Yuanlong Zhang on the AI-assisted optical design and on following disease progression in animal models."
+    paper: airscope
+
+  - date: 2026-10-21
+    outlet: "South China Morning Post"
+    title: "China builds the world's smallest wearable brain monitor with a cortex-wide view"
+    url: "https://www.scmp.com/news/china/science/article/3371534/china-builds-worlds-smallest-wearable-brain-monitor-cortex-wide-view"
+    byline: "Dannie Peng"
+    summary: "Describes Airscope as the lightest device of its kind, giving researchers a view of thousands of individual neurons at once in untethered laboratory animals."
+    paper: airscope
+
+  - date: 2026-10-21
+    outlet: "DeepTech深科技"
+    label: "Interview"
+    title: "清华团队用AI造出世界最轻介观显微镜！仅重1克，小鼠奔跑、社交时也能看清大脑活动"
+    title_en: "Tsinghua team uses AI to build the world's lightest mesoscope: at 1 gram, it images brain activity while mice run and socialize"
+    url: "https://www.163.com/dy/article/L9OTR48N05119734.html"
+    summary: "A long-form conversation with Yuanlong Zhang about Airscope's design, its low hardware cost, and the case for studying the brain during natural behaviour."
+    paper: airscope
+
+  - date: 2026-10-20
+    outlet: "Global Times"
+    title: "Chinese scientists develop world's lightest 1-gram wireless mesoscale microscope, a new tool for neuroscience research and BCI research"
+    url: "https://www.globaltimes.cn/page/202610/1372658.shtml"
+    byline: "Du Qiongfang"
+    summary: "Reports that Airscope can record more than 8,500 cortical neurons in a single mouse, 25 times the capacity of existing wireless devices."
+    paper: airscope
+
+  - date: 2026-10-20
+    outlet: "新华网 (Xinhua)"
+    title: "1克！中国造微型“脑探测器”如何“读懂大脑”？"
+    title_en: "One gram: how does a Chinese-built miniature “brain probe” read the brain?"
+    url: "https://www.news.cn/tech/20261020/dc3df4ed416641e8a0a91337a60bede9/c.html"
+    byline: "魏梦佳, 刘洋"
+    summary: "Xinhua's feature on Airscope, with Yuanlong Zhang explaining the limits of cabled miniature microscopes and how the device was designed."
+    paper: airscope
+    also:
+      label: "Xinhua's English report"
+      url: "https://en.people.cn/n3/2026/1020/c90000-20510572.html"
+
+  - date: 2026-10-20
+    outlet: "科技日报 (Science and Technology Daily)"
+    title: "仅重1克的百万像素无线介观显微镜研制成功"
+    title_en: "A 1-gram, megapixel wireless mesoscope is developed"
+    url: "https://www.stdaily.com/web/gdxw/2026-10/20/content_599058.html"
+    byline: "华凌"
+    summary: "News report on the Airscope paper, including the result that cortical activity predicted the outcome of competition between mice with 81.8% accuracy."
+    paper: airscope
+
+  - date: 2026-10-19
+    date_display: "2026"
+    outlet: "Tsinghua University"
+    label: "Press release"
+    title: "Tsinghua team develops world's lightest mesoscope"
+    url: "https://www.tsinghua.edu.cn/en/info/1245/15107.htm"
+    summary: "The university's account of the work: mice explore a miniature habitat while Airscope records thousands of neurons in their cerebral cortex."
+    paper: airscope
+
+  # ------------------------------------------------------------------ RUSH3D
+  - date: 2025-03-27
+    outlet: "北京日报 (Beijing Daily)"
+    title: "10项重大成果亮相！2025中关村论坛重大科技成果发布"
+    title_en: "Ten major achievements unveiled at the 2025 Zhongguancun Forum"
+    url: "https://www.tsinghua.edu.cn/info/1182/117833.htm"
+    byline: "刘苏雅"
+    summary: "The high-resolution 3D mesoscale fluorescence microscopy behind RUSH3D was released as one of ten major scientific and technological achievements at the opening of the 2025 Zhongguancun Forum."
+    paper: rush3d
+
+  - date: 2024-11-01
+    date_display: "November 2024"
+    outlet: "Nature Methods"
+    label: "Research highlight"
+    title: "A leap for mesoscale imaging"
+    url: "https://doi.org/10.1038/s41592-024-02508-y"
+    byline: "Rita Strack"
+    summary: "A research highlight on RUSH3D, a computational mesoscope for large-scale volumetric imaging of intravital dynamics at cellular resolution."
+    paper: rush3d
+
+  - date: 2024-10-22
+    outlet: "科技日报 (Science and Technology Daily)"
+    title: "超级显微镜“上新” 大脑活动看得清"
+    title_en: "A “super microscope” upgrade brings brain activity into view"
+    url: "https://www.stdaily.com/web/gdxw/2024-10/21/content_245878.html"
+    byline: "华凌"
+    summary: "A feature on RUSH3D, which images in 3D at 20 Hz for tens of hours with low phototoxicity, and on the first observations it enabled in neuroscience and immunology."
+    paper: rush3d
+
+  - date: 2024-09-19
+    outlet: "光明日报 (Guangming Daily)"
+    title: "清华大学团队研制成功超级显微镜"
+    title_en: "Tsinghua team builds a “super microscope”"
+    url: "https://www.tsinghua.edu.cn/info/1182/114004.htm"
+    byline: "邓晖"
+    summary: "Reports the Cell paper introducing RUSH3D and how the instrument fills a gap in mesoscale observation of living mammalian tissue."
+    paper: rush3d
+
+  - date: 2024-09-14
+    outlet: "人民日报客户端 (People's Daily)"
+    title: "火眼金睛！清华大学团队研发新型超级显微镜"
+    title_en: "Sharp eyes: Tsinghua team develops a new “super microscope”"
+    url: "https://www.peopleapp.com/column/30046603932-500005756333"
+    byline: "吴月"
+    summary: "Early coverage of RUSH3D, including cortex-wide 3D neural imaging in mice and observations of immune responses after acute brain injury."
+    paper: rush3d
+
+  # ------------------------------------------------------------------ MesoLF
+  - date: 2023-03-22
+    outlet: "The Rockefeller University"
+    label: "Press release"
+    title: "New technique captures unprecedented view of the active brain"
+    url: "https://www.rockefeller.edu/news/33786-new-technique-captures-unprecedented-view-of-the-active-brain"
+    summary: "Introduces MesoLF, a mesoscale light-field microscopy platform for recording the activity of thousands of neurons across cortical areas."
+    paper: mesolf
+
+  - date: 2023-03-01
+    date_display: "March 2023"
+    outlet: "Photonics Spectra"
+    title: "Machine Learning Enhances Light-Field Imaging-Based Method"
+    url: "https://photonics.com/Articles/Machine_Learning_Enhances_Light-Field/a68882"
+    summary: "Describes MesoLF as a modular hardware and software solution that recorded thousands of neurons in mouse cortex at depths of up to 350 µm."
+    paper: mesolf
